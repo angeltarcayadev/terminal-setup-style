@@ -1,32 +1,34 @@
-<h1 align="center">
-  Terminal Setup Style
-</h1>
+# 🎨 Terminal Setup Style
 
-<p align="center">
-  <i align="center">Motor de temas para tu terminal en VS Code 🚀</i>
-</p>
+### Extensión de VS Code · 27 temas para tu terminal integrada
 
-<p align="center">
-  <a href="https://github.com/angeltarcayadev/terminal-setup-style/blob/main/LICENSE"><img src="https://img.shields.io/github/license/angeltarcayadev/terminal-setup-style?color=blue&style=for-the-badge" alt="License"></a>
-  <a href="https://github.com/angeltarcayadev/terminal-setup-style/releases"><img src="https://img.shields.io/github/v/release/angeltarcayadev/terminal-setup-style?color=blue&style=for-the-badge" alt="Build Status"></a>
-  <a href="https://github.com/angeltarcayadev/terminal-setup-style/blob/main/README.md"><img src="https://github.com/angeltarcayadev/terminal-setup-style/blob/main/README.md" alt="Documentation"></a>
-</p>
+[![Terminal Setup Style](https://angeltarcaya.vercel.app/assets/img/projects/terminal-setup.jpg)](https://marketplace.visualstudio.com/items?itemName=angel-t-dev.terminal-setup-style)
 
-<p align="center">
-  Este repositorio fue hecho con pasión para la comunidad de desarrolladores. 💻❤️
-</p>
+[![Versión](https://img.shields.io/github/v/release/angeltarcayadev/terminal-setup-style?label=versi%C3%B3n&style=flat-square)](https://github.com/angeltarcayadev/terminal-setup-style/releases)
+[![Stars](https://img.shields.io/github/stars/angeltarcayadev/terminal-setup-style?label=estrellas&style=flat-square)](https://github.com/angeltarcayadev/terminal-setup-style)
+[![Licencia](https://img.shields.io/github/license/angeltarcayadev/terminal-setup-style?label=licencia&style=flat-square)](https://github.com/angeltarcayadev/terminal-setup-style/blob/main/LICENSE)
+![TypeScript](https://img.shields.io/badge/TypeScript-VS_Code_API-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-<p align="center">
-  <a href="https://github.com/sponsors/angeltarcayadev"><img src="https://img.shields.io/badge/Sponsors-CodeRabbit_J-blue?style=for-the-badge" alt="Sponsors"></a>
-  <br>
-  <i>¿Quieres convertirte en patrocinador?</i>
-</p>
+Extensión para **Visual Studio Code** que inyecta temas de Oh My Posh en la terminal integrada, con indicadores de Git, tiempo de ejecución, batería y entorno de Python o Node.
 
-## Acerca de este Proyecto
+> 🖼️ **27 temas** para elegir desde la configuración de VS Code, con vista previa más abajo.
 
-Lo que comenzó como un pequeño experimento, resultó en una extensión altamante personalizable para **Visual Studio Code** que inyecta temas visuales atractivos directamente en tu terminal integrada. Disfruta de indicadores visuales de Git, tiempo de ejecución, nivel de batería, entorno virtual (Python, Node, etc) y más.
+> 💻 ¿Usás Windows Terminal fuera de VS Code? **[Terminal-Setup](https://github.com/angeltarcayadev/Terminal-Setup)** instala el mismo estilo con un solo comando.
+
+## Instalala
+
+[![Marketplace](https://img.shields.io/badge/Marketplace-VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white&labelColor=101010)](https://marketplace.visualstudio.com/items?itemName=angel-t-dev.terminal-setup-style)
+[![Releases](https://img.shields.io/badge/Descargar-.vsix-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=101010)](https://github.com/angeltarcayadev/terminal-setup-style/releases)
+
+## 💡 Acerca del proyecto
+
+Lo que comenzó como un pequeño experimento, resultó en una extensión altamente personalizable para **Visual Studio Code** que inyecta temas visuales atractivos directamente en tu terminal integrada. Disfruta de indicadores visuales de Git, tiempo de ejecución, nivel de batería, entorno virtual (Python, Node, etc) y más.
 
 ## 📦 Instalación
+
+**Opción rápida:** instalala desde el [Marketplace de VS Code](https://marketplace.visualstudio.com/items?itemName=angel-t-dev.terminal-setup-style).
+
+**Desde VS Code:**
 
 1. Abre **Visual Studio Code**.
 2. Ve a la sección de **Extensiones** (Ctrl+Shift+X).
@@ -37,7 +39,7 @@ Lo que comenzó como un pequeño experimento, resultó en una extensión altaman
 ## 🚀 Uso y Configuración
 
 Después de instalar, puedes cambiar el tema directamente desde las configuraciones:
-1. Ve a **Settings (Configuraciones)** -> Busca Terminal Setup Style.
+1. Abre la **Configuración** (`Ctrl + ,`) y busca **Terminal Setup Style**.
 2. Selecciona un tema de la lista desplegable. ¡Los cambios se aplicarán al instante en tus nuevas terminales!
 
 ## 🖼️ Galería de Temas
@@ -188,6 +190,16 @@ Aquí tienes un vistazo de los **27 increíbles temas** que puedes elegir.
 ¿Quieres saber qué hay de nuevo en esta versión o ver el historial de actualizaciones? Revisa nuestro **[Registro de Cambios (Changelog)](CHANGELOG.md)** para enterarte de todas las mejoras, nuevos temas y correcciones.
 
 ---
-<p align="center">
-  <i>Desarrollado y mantenido con ❤️ por <a href="https://github.com/angeltarcayadev">angeltarcayadev</a>.</i>
-</p>
+## 🔗 Proyecto relacionado
+
+¿Usás Windows Terminal o PowerShell fuera de VS Code? **[Terminal-Setup](https://github.com/angeltarcayadev/Terminal-Setup)** instala el mismo estilo con un solo comando.
+
+## Autor
+
+**Angel Eduardo Tarcaya** · Desarrollador web · Datos e IA · Jujuy, Argentina
+
+[![Portafolio](https://img.shields.io/badge/Portafolio-angeltarcaya.vercel.app-E02D2D?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=101010)](https://angeltarcaya.vercel.app/proyectos/terminal-setup/)
+[![GitHub](https://img.shields.io/badge/GitHub-angeltarcayadev-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=101010)](https://github.com/angeltarcayadev)
+[![Email](https://img.shields.io/badge/Email-angeltarcaya.dev@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=101010)](mailto:angeltarcaya.dev@gmail.com)
+
+Licencia [MIT](LICENSE).
